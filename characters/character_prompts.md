@@ -1,13 +1,11 @@
 # مهر الخمسمية — برومبتس الشخصيات (جاهزة للنسخ)
 
-**الإعدادات:** الشيت بنسبة **16:9**، والوجه واللبس بنسبة **3:4**. الموديل اللي بيمسك الوجه من الصورة: Seedream / Nano Banana. للوجه الجديد من نص: Soul 2.
-
-بالكليبات بنستخدم **الشيت** بس.
+**الإعدادات:** الشيت **16:9**، الوجه واللبس **3:4**. للشيت من صورة: Seedream / Nano Banana. للوجه الجديد من نص: Soul 2. بالكليبات بنستخدم **الشيت** بس.
 
 ---
 
 ## أ. الشخصيات الرئيسية — شيت واحد لكل شخصية
-بترفع صورة الـ PDF كـ Reference وبتلصق البرومبت.
+ارفع صورة الـ PDF كـ Reference والصق البرومبت.
 
 ### 1. فراس
 **Reference:** `references/01_firas.jpeg` · **16:9**
@@ -40,7 +38,7 @@ the attached reference image is the single source of truth for this person's fac
 ```
 
 ### 1ب. فراس بالبليزر (الحلقة 7)
-**Reference:** شيت فراس · **9:16 أو 3:4**
+**Reference:** شيت فراس · **3:4**
 ```text
 the attached reference image is the single source of truth for this man's face, hair and beard: a full likeness match to it. A full-length photograph on a plain light-grey studio backdrop, cinematic live-action realism. He wears his best outfit for a date: a shiny navy blazer one size too big, the shoulders slightly too wide and the sleeves a little long, buttoned once, over the same dark teal button-up shirt now buttoned to the top, slim black trousers, polished black loafers. He stands stiffly, adjusting the blazer lapel, trying hard to look important. Soft even front light, natural skin texture, subtle film grain.
 ```
@@ -48,7 +46,7 @@ the attached reference image is the single source of truth for this man's face, 
 ---
 
 ## ب. الشخصيات الثانوية — 3 خطوات لكل شخصية
-1. **الوجه** 3:4 بدون reference. 2. **اللبس** 3:4 بدون reference. 3. **الشيت** 16:9: Reference 1 = الوجه، Reference 2 = اللبس.
+1. **الوجه** 3:4 بدون reference · 2. **اللبس** 3:4 بدون reference · 3. **الشيت** 16:9: Reference 1 = الوجه، Reference 2 = اللبس.
 
 ### S1 — هبة (محاسبة) · الحلقة 2
 
@@ -62,7 +60,7 @@ A top-down flat-lay photograph of one complete outfit, laid out as a single dres
 ```
 **الشيت** (16:9)
 ```text
-the attached reference image is the single source of truth for this person's face, hair, body and clothes: a full likeness match to it. Create a horizontal three-panel photographic character appearance sheet on a plain neutral light-grey studio backdrop with thin white vertical separators, soft even diffused front light in all three panels, cinematic live-action realism, natural skin texture, subtle film grain. [DESCRIPTION]. Left panel: a full-length front view, standing straight, arms loose at the sides. Centre panel: a full-length rear view. Right panel: one large head-and-shoulders portrait, the same face as the reference, eyes to the camera. Exactly one visible face across the sheet, in the right panel only. The garments stay identical across all three views.
+the first attached reference image is the single source of truth for this person's face: a full likeness match to it. the second attached reference image is the single source of truth for the clothes, now worn on the body. Create a horizontal three-panel photographic character appearance sheet on a plain neutral light-grey studio backdrop with thin white vertical separators, soft even diffused front light in all three panels, cinematic live-action realism, natural skin texture, subtle film grain. an adult woman of medium height and slim build, wearing the light-grey hijab wrapped around the face with no hair showing, the cream blouse, charcoal tailored trousers and black flat shoes. Left panel: a full-length front view, standing straight, arms loose at the sides. Centre panel: a full-length rear view. Right panel: one large head-and-shoulders portrait, the same face as the first reference, eyes to the camera. Exactly one visible face across the sheet, in the right panel only. The garments stay identical across all three views.
 ```
 
 ### S2 — أبو خالد · الحلقة 3
@@ -77,7 +75,7 @@ A top-down flat-lay photograph of one complete outfit, laid out as a single dres
 ```
 **الشيت** (16:9)
 ```text
-the attached reference image is the single source of truth for this person's face, hair, body and clothes: a full likeness match to it. Create a horizontal three-panel photographic character appearance sheet on a plain neutral light-grey studio backdrop with thin white vertical separators, soft even diffused front light in all three panels, cinematic live-action realism, natural skin texture, subtle film grain. [DESCRIPTION]. Left panel: a full-length front view, standing straight, arms loose at the sides. Centre panel: a full-length rear view. Right panel: one large head-and-shoulders portrait, the same face as the reference, eyes to the camera. Exactly one visible face across the sheet, in the right panel only. The garments stay identical across all three views.
+the first attached reference image is the single source of truth for this person's face: a full likeness match to it. the second attached reference image is the single source of truth for the clothes, now worn on the body. Create a horizontal three-panel photographic character appearance sheet on a plain neutral light-grey studio backdrop with thin white vertical separators, soft even diffused front light in all three panels, cinematic live-action realism, natural skin texture, subtle film grain. a broad, heavy-set older man wearing the dark grey suit jacket over the long white dishdasha-style shirt, black leather sandals, prayer beads in his right hand. Left panel: a full-length front view, standing straight, arms loose at the sides. Centre panel: a full-length rear view. Right panel: one large head-and-shoulders portrait, the same face as the first reference, eyes to the camera. Exactly one visible face across the sheet, in the right panel only. The garments stay identical across all three views.
 ```
 
 ### S3 — أم خالد · الحلقة 3
@@ -92,7 +90,7 @@ A top-down flat-lay photograph of one complete outfit, laid out as a single dres
 ```
 **الشيت** (16:9)
 ```text
-the attached reference image is the single source of truth for this person's face, hair, body and clothes: a full likeness match to it. Create a horizontal three-panel photographic character appearance sheet on a plain neutral light-grey studio backdrop with thin white vertical separators, soft even diffused front light in all three panels, cinematic live-action realism, natural skin texture, subtle film grain. [DESCRIPTION]. Left panel: a full-length front view, standing straight, arms loose at the sides. Centre panel: a full-length rear view. Right panel: one large head-and-shoulders portrait, the same face as the reference, eyes to the camera. Exactly one visible face across the sheet, in the right panel only. The garments stay identical across all three views.
+the first attached reference image is the single source of truth for this person's face: a full likeness match to it. the second attached reference image is the single source of truth for the clothes, now worn on the body. Create a horizontal three-panel photographic character appearance sheet on a plain neutral light-grey studio backdrop with thin white vertical separators, soft even diffused front light in all three panels, cinematic live-action realism, natural skin texture, subtle film grain. a medium-height, sturdy older woman in the white hijab with no hair showing and the long black gold-embroidered abaya to the ankles, black flat shoes. Left panel: a full-length front view, standing straight, arms loose at the sides. Centre panel: a full-length rear view. Right panel: one large head-and-shoulders portrait, the same face as the first reference, eyes to the camera. Exactly one visible face across the sheet, in the right panel only. The garments stay identical across all three views.
 ```
 
 ### S4 — خالد (الابن) · الحلقة 3
@@ -107,7 +105,7 @@ A top-down flat-lay photograph of one complete outfit, laid out as a single dres
 ```
 **الشيت** (16:9)
 ```text
-the attached reference image is the single source of truth for this person's face, hair, body and clothes: a full likeness match to it. Create a horizontal three-panel photographic character appearance sheet on a plain neutral light-grey studio backdrop with thin white vertical separators, soft even diffused front light in all three panels, cinematic live-action realism, natural skin texture, subtle film grain. [DESCRIPTION]. Left panel: a full-length front view, standing straight, arms loose at the sides. Centre panel: a full-length rear view. Right panel: one large head-and-shoulders portrait, the same face as the reference, eyes to the camera. Exactly one visible face across the sheet, in the right panel only. The garments stay identical across all three views.
+the first attached reference image is the single source of truth for this person's face: a full likeness match to it. the second attached reference image is the single source of truth for the clothes, now worn on the body. Create a horizontal three-panel photographic character appearance sheet on a plain neutral light-grey studio backdrop with thin white vertical separators, soft even diffused front light in all three panels, cinematic live-action realism, natural skin texture, subtle film grain. a tall lanky young man in the grey zip-up hoodie, black track pants, white socks and black slide sandals. Left panel: a full-length front view, standing straight, arms loose at the sides. Centre panel: a full-length rear view. Right panel: one large head-and-shoulders portrait, the same face as the first reference, eyes to the camera. Exactly one visible face across the sheet, in the right panel only. The garments stay identical across all three views.
 ```
 
 ### S5 — رنا · الحلقة 4
@@ -122,7 +120,7 @@ A top-down flat-lay photograph of one complete outfit, laid out as a single dres
 ```
 **الشيت** (16:9)
 ```text
-the attached reference image is the single source of truth for this person's face, hair, body and clothes: a full likeness match to it. Create a horizontal three-panel photographic character appearance sheet on a plain neutral light-grey studio backdrop with thin white vertical separators, soft even diffused front light in all three panels, cinematic live-action realism, natural skin texture, subtle film grain. [DESCRIPTION]. Left panel: a full-length front view, standing straight, arms loose at the sides. Centre panel: a full-length rear view. Right panel: one large head-and-shoulders portrait, the same face as the reference, eyes to the camera. Exactly one visible face across the sheet, in the right panel only. The garments stay identical across all three views.
+the first attached reference image is the single source of truth for this person's face: a full likeness match to it. the second attached reference image is the single source of truth for the clothes, now worn on the body. Create a horizontal three-panel photographic character appearance sheet on a plain neutral light-grey studio backdrop with thin white vertical separators, soft even diffused front light in all three panels, cinematic live-action realism, natural skin texture, subtle film grain. a slim, polished woman in the loosely draped beige silk hijab, cream satin blouse, wide camel trousers and nude heels, the black quilted handbag on her arm. Left panel: a full-length front view, standing straight, arms loose at the sides. Centre panel: a full-length rear view. Right panel: one large head-and-shoulders portrait, the same face as the first reference, eyes to the camera. Exactly one visible face across the sheet, in the right panel only. The garments stay identical across all three views.
 ```
 
 ### S6 — دانا (معلّمة) · الحلقة 5
@@ -137,7 +135,7 @@ A top-down flat-lay photograph of one complete outfit, laid out as a single dres
 ```
 **الشيت** (16:9)
 ```text
-the attached reference image is the single source of truth for this person's face, hair, body and clothes: a full likeness match to it. Create a horizontal three-panel photographic character appearance sheet on a plain neutral light-grey studio backdrop with thin white vertical separators, soft even diffused front light in all three panels, cinematic live-action realism, natural skin texture, subtle film grain. [DESCRIPTION]. Left panel: a full-length front view, standing straight, arms loose at the sides. Centre panel: a full-length rear view. Right panel: one large head-and-shoulders portrait, the same face as the reference, eyes to the camera. Exactly one visible face across the sheet, in the right panel only. The garments stay identical across all three views.
+the first attached reference image is the single source of truth for this person's face: a full likeness match to it. the second attached reference image is the single source of truth for the clothes, now worn on the body. Create a horizontal three-panel photographic character appearance sheet on a plain neutral light-grey studio backdrop with thin white vertical separators, soft even diffused front light in all three panels, cinematic live-action realism, natural skin texture, subtle film grain. a medium-height woman in the navy hijab with no hair showing, the long oatmeal cardigan over the dark green ankle-length skirt, flat black shoes, a red pen in her hand. Left panel: a full-length front view, standing straight, arms loose at the sides. Centre panel: a full-length rear view. Right panel: one large head-and-shoulders portrait, the same face as the first reference, eyes to the camera. Exactly one visible face across the sheet, in the right panel only. The garments stay identical across all three views.
 ```
 
 ### S7 — سمر (مهندسة) · الحلقة 6
@@ -152,7 +150,7 @@ A top-down flat-lay photograph of one complete outfit, laid out as a single dres
 ```
 **الشيت** (16:9)
 ```text
-the attached reference image is the single source of truth for this person's face, hair, body and clothes: a full likeness match to it. Create a horizontal three-panel photographic character appearance sheet on a plain neutral light-grey studio backdrop with thin white vertical separators, soft even diffused front light in all three panels, cinematic live-action realism, natural skin texture, subtle film grain. [DESCRIPTION]. Left panel: a full-length front view, standing straight, arms loose at the sides. Centre panel: a full-length rear view. Right panel: one large head-and-shoulders portrait, the same face as the reference, eyes to the camera. Exactly one visible face across the sheet, in the right panel only. The garments stay identical across all three views.
+the first attached reference image is the single source of truth for this person's face: a full likeness match to it. the second attached reference image is the single source of truth for the clothes, now worn on the body. Create a horizontal three-panel photographic character appearance sheet on a plain neutral light-grey studio backdrop with thin white vertical separators, soft even diffused front light in all three panels, cinematic live-action realism, natural skin texture, subtle film grain. a medium-height, athletic woman in the olive-green hijab, white shirt, dark jeans and white sneakers, a car key on a lanyard in her hand. Left panel: a full-length front view, standing straight, arms loose at the sides. Centre panel: a full-length rear view. Right panel: one large head-and-shoulders portrait, the same face as the first reference, eyes to the camera. Exactly one visible face across the sheet, in the right panel only. The garments stay identical across all three views.
 ```
 
 ### S8 — أبو سمر · الحلقة 6
@@ -167,7 +165,7 @@ A top-down flat-lay photograph of one complete outfit, laid out as a single dres
 ```
 **الشيت** (16:9)
 ```text
-the attached reference image is the single source of truth for this person's face, hair, body and clothes: a full likeness match to it. Create a horizontal three-panel photographic character appearance sheet on a plain neutral light-grey studio backdrop with thin white vertical separators, soft even diffused front light in all three panels, cinematic live-action realism, natural skin texture, subtle film grain. [DESCRIPTION]. Left panel: a full-length front view, standing straight, arms loose at the sides. Centre panel: a full-length rear view. Right panel: one large head-and-shoulders portrait, the same face as the reference, eyes to the camera. Exactly one visible face across the sheet, in the right panel only. The garments stay identical across all three views.
+the first attached reference image is the single source of truth for this person's face: a full likeness match to it. the second attached reference image is the single source of truth for the clothes, now worn on the body. Create a horizontal three-panel photographic character appearance sheet on a plain neutral light-grey studio backdrop with thin white vertical separators, soft even diffused front light in all three panels, cinematic live-action realism, natural skin texture, subtle film grain. a medium-height, slightly round older man in the navy polo shirt, beige chinos and brown loafers, car keys in his hand. Left panel: a full-length front view, standing straight, arms loose at the sides. Centre panel: a full-length rear view. Right panel: one large head-and-shoulders portrait, the same face as the first reference, eyes to the camera. Exactly one visible face across the sheet, in the right panel only. The garments stay identical across all three views.
 ```
 
 ### S9 — ليان (البلوجر) · الحلقة 7
@@ -182,7 +180,39 @@ A top-down flat-lay photograph of one complete outfit, laid out as a single dres
 ```
 **الشيت** (16:9)
 ```text
-the attached reference image is the single source of truth for this person's face, hair, body and clothes: a full likeness match to it. Create a horizontal three-panel photographic character appearance sheet on a plain neutral light-grey studio backdrop with thin white vertical separators, soft even diffused front light in all three panels, cinematic live-action realism, natural skin texture, subtle film grain. [DESCRIPTION]. Left panel: a full-length front view, standing straight, arms loose at the sides. Centre panel: a full-length rear view. Right panel: one large head-and-shoulders portrait, the same face as the reference, eyes to the camera. Exactly one visible face across the sheet, in the right panel only. The garments stay identical across all three views.
+the first attached reference image is the single source of truth for this person's face: a full likeness match to it. the second attached reference image is the single source of truth for the clothes, now worn on the body. Create a horizontal three-panel photographic character appearance sheet on a plain neutral light-grey studio backdrop with thin white vertical separators, soft even diffused front light in all three panels, cinematic live-action realism, natural skin texture, subtle film grain. a slim stylish woman in the cream turban-style hijab, oversized glasses, the oversized beige blazer, white top, wide cream trousers and white chunky sneakers, holding a phone. Left panel: a full-length front view, standing straight, arms loose at the sides. Centre panel: a full-length rear view. Right panel: one large head-and-shoulders portrait, the same face as the first reference, eyes to the camera. Exactly one visible face across the sheet, in the right panel only. The garments stay identical across all three views.
+```
+
+### S10 — الزبونة وجوزها · الحلقة 10
+
+**الزبونة**
+
+**الوجه** (3:4)
+```text
+front-view shot, face close up of an adult Jordanian Arab woman in her thirties, a round cheerful face, olive skin, laughing dark eyes. Her hair is fully covered by a hijab with a small floral print in blue and white. A cheerful, chatty expression. Head-and-shoulders, whole head visible, seamless bright white studio backdrop, soft even light on both sides of the face, neutral colour, true-to-life realism, natural skin texture with visible pores, gaze locked on the lens.
+```
+**اللبس** (3:4)
+```text
+A top-down flat-lay photograph of one complete outfit, laid out as a single dressed figure on a plain light stone-grey linen background, in a vertical 3:4 frame, like a wardrobe department continuity photograph. a blue-and-white floral-print hijab; a long camel coat to mid-calf; dark trousers; brown flat shoes; a brown shoulder bag. A palette of camel, blue and white. Each piece appears once. Soft, even, neutral daylight from directly above, gentle natural shadows, true-to-life colour and texture. Clean, crisp, high-resolution photograph.
+```
+**الشيت** (16:9)
+```text
+the first attached reference image is the single source of truth for this person's face: a full likeness match to it. the second attached reference image is the single source of truth for the clothes, now worn on the body. Create a horizontal three-panel photographic character appearance sheet on a plain neutral light-grey studio backdrop with thin white vertical separators, soft even diffused front light in all three panels, cinematic live-action realism, natural skin texture, subtle film grain. a medium-height woman in the floral hijab with no hair showing, the long camel coat, dark trousers and brown flats, shoulder bag on her arm. Left panel: a full-length front view, standing straight, arms loose at the sides. Centre panel: a full-length rear view. Right panel: one large head-and-shoulders portrait, the same face as the first reference, eyes to the camera. Exactly one visible face across the sheet, in the right panel only. The garments stay identical across all three views.
+```
+
+**جوزها**
+
+**الوجه** (3:4)
+```text
+front-view shot, face close up of an adult Jordanian Arab man in his late thirties, a square face, short black hair, a short black beard. A patient, slightly tired expression. Head-and-shoulders, whole head visible, seamless bright white studio backdrop, soft even light on both sides of the face, neutral colour, true-to-life realism, natural skin texture with visible pores, gaze locked on the lens.
+```
+**اللبس** (3:4)
+```text
+A top-down flat-lay photograph of one complete outfit, laid out as a single dressed figure on a plain light stone-grey linen background, in a vertical 3:4 frame, like a wardrobe department continuity photograph. a black leather jacket; a grey sweater; dark jeans; black sneakers. A palette of black and grey. Each piece appears once. Soft, even, neutral daylight from directly above, gentle natural shadows, true-to-life colour and texture. Clean, crisp, high-resolution photograph.
+```
+**الشيت** (16:9)
+```text
+the first attached reference image is the single source of truth for this person's face: a full likeness match to it. the second attached reference image is the single source of truth for the clothes, now worn on the body. Create a horizontal three-panel photographic character appearance sheet on a plain neutral light-grey studio backdrop with thin white vertical separators, soft even diffused front light in all three panels, cinematic live-action realism, natural skin texture, subtle film grain. a medium-height man in the black leather jacket over a grey sweater, dark jeans and black sneakers. Left panel: a full-length front view, standing straight, arms loose at the sides. Centre panel: a full-length rear view. Right panel: one large head-and-shoulders portrait, the same face as the first reference, eyes to the camera. Exactly one visible face across the sheet, in the right panel only. The garments stay identical across all three views.
 ```
 
 ---
