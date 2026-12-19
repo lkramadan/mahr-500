@@ -48,3 +48,19 @@ Vertical 9:16 photo. Inside the furniture showroom (image_3). Medium two-shot on
 ---
 
 **بالمونتاج:** أوّل C2 شاشة التعليق: «قصدي الطقم الأخضر اللي قاعد عليه… مع الطاولات ولا الطاولات لحال؟» وخلّيها وقت كافي للقراءة، لأنّ النكتة كلها فيها. بعدها ردّ أم فايز: «الطاولات لحال يا خالتي». وبالآخر «نهاية الحلقة».
+
+---
+
+## E01-S4-FULL — المشهد كامل بلقطة وحدة (15 ث)
+
+بديل عن C1 + C2.
+
+**فريم البداية:**
+```text
+Vertical 9:16 photo. Inside the furniture showroom (image_3). Medium two-shot from the front on the emerald-green velvet chesterfield: Firas (image_1) holds a small coffee cup just above the coffee table, a smug look on his face; Umm Fayez (image_2) sits close beside him holding her phone in both hands, finger raised to type, the back of the phone to the camera. The sofa arms are bare, no price tag anywhere. A single metal screw on the coffee table. 35mm, shallow depth of field, warm natural grade, film grain.
+```
+
+**Seedance EN:**
+```text
+<<<image_1>>> Firas, <<<image_2>>> Umm Fayez, <<<image_3>>> furniture showroom. Style & Mood: Warm naturalistic realism, furniture showroom in Zarqa, warm chandelier light, 35mm, shallow depth of field, gentle film grain, deadpan social comedy. Dynamic Description: One continuous 15-second take, no cuts, medium two-shot from the front with a very slow push-in, the back of the phone always to the camera. 0-4s: Firas (<<<image_1>>>) sets his coffee cup on the table, smooths his hair back with one hand, raises a palm to stop his mother from typing and speaks, smug. 4-8s: the phone chimes; Umm Fayez (<<<image_2>>>) reads in silence with a perfectly serious face while Firas waits, chin raised, hopeful. 8-11s: she types with one finger, saying her reply aloud with full confidence. 11-14s: she lowers the phone, leans towards Firas and confides in him, delighted. 14-15s: Firas gives a slow, knowing nod; both hold still. Static Description: Emerald-green velvet chesterfield with bare arms and no price tag, gold crystal chandelier above, dark-wood coffee table with a single metal screw, furniture wrapped in plastic behind. Audio: The cup clinks on the table. Firas, smug and unhurried: «قبل ما تردّي، افتحي صورتها أشوف.» A notification chime, then quiet. Umm Fayez, confident, as she types: «الطاولات لحال يا خالتي.» Then low and delighted: «بتفتح معك موضوع يا يمّا.» Silence. No music.
+```
