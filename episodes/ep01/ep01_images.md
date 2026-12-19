@@ -30,3 +30,11 @@ the first attached reference image is the single source of truth for this man's 
 ---
 
 **الترتيب:** المحلّ ← بطاقة السعر ← الصورة الرسمية. لما يجهزوا احفظهم بمجلد `references/` بأسماء `06_location_shop`، `07_prop_price_tag`، `08_firas_official_photo`.
+
+---
+
+## 4. PROP — طقم الطاولات (طاولة وسط + طاولتين جانبيات)
+**4:5 · Reference: صورة المحلّ** · insert للمشهد 4 «مع الطاولات ولا الطاولات لحال؟»
+```text
+the attached reference image is the single source of truth for the furniture showroom and for the low dark-wood coffee table: keep the same wood colour, finish and design. A photograph of a matching three-piece table set displayed together in the same showroom, no people: the low rectangular dark-wood coffee table in the centre, and two small square side tables in the same dark wood and the same style, one on each side of it. Polished walnut-brown wood, gently curved carved legs, thin brass trim along the edges, empty table tops. The set stands on the patterned red-and-cream rug, with the emerald-green velvet chesterfield softly out of focus behind. Static eye-level front view, all three tables fully visible. Warm chandelier light, 35mm lens, gentle film grain, true-to-life realism. No text, no price tags.
+```
