@@ -48,3 +48,14 @@ Vertical 9:16 photo. Inside the furniture showroom (image_3). Medium two-shot on
 ---
 
 **بالمونتاج:** بعد C1 شاشة فيسبوك فيها الصورة الرسمية والكابشن «عريسنا الله يحميه ❤». بثانيتين القراءة بـ C2 شاشة التعليق: «مرحبا خالتي، لسّه متاح؟»
+
+---
+
+## E01-S3-FULL — المشهد كامل بلقطة وحدة (15 ث)
+
+بديل عن C1 + C2. فريم البداية نفسه تبع C1.
+
+**Seedance EN:**
+```text
+<<<image_1>>> Firas, <<<image_2>>> Umm Fayez, <<<image_3>>> furniture showroom. Style & Mood: Warm naturalistic realism, furniture showroom in Zarqa, warm chandelier light, 35mm, shallow depth of field, gentle film grain, deadpan social comedy. Dynamic Description: One continuous 15-second take, no cuts, medium two-shot from the front with a very slow push-in, the back of the phone always to the camera. 0-5s: Umm Fayez (<<<image_2>>>) types slowly with one finger, saying the words as she writes them, while Firas (<<<image_1>>>) sips his coffee beside her; she presses the screen with one firm, ceremonial tap. 5-7s: she smiles and lowers the phone to put it away. 7-10s: the phone chimes; she lifts it again and reads in silence, her eyes lighting up. 10-13s: she slaps Firas on the knee with joy and speaks to him. 13-15s: Firas steadies his coffee cup and nods slowly, completely unsurprised; both hold still. Static Description: Emerald-green velvet chesterfield with bare arms and no price tag, gold crystal chandelier above, dark-wood coffee table with a single metal screw, furniture wrapped in plastic behind. Audio: Umm Fayez, slowly and tenderly as she types: «عريسنا الله يحميه.» A soft tap and a light posting whoosh. A notification chime, then quiet. A slap on the knee, then Umm Fayez, thrilled: «شايف يمّا؟ بعدها الصورة سخنة!» No music.
+```
