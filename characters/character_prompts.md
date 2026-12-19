@@ -56,7 +56,7 @@ front-view shot, face close up of an adult Jordanian Arab woman in her late twen
 ```
 **اللبس** (3:4)
 ```text
-A top-down flat-lay photograph of one complete outfit, laid out as a single dressed figure on a plain light stone-grey linen background, in a vertical 3:4 frame, like a wardrobe department continuity photograph. a plain light-grey hijab folded into a triangle at the top; a cream long-sleeve blouse; charcoal wide tailored trousers; small gold stud earrings; black pointed flat shoes. A palette of grey, cream and charcoal. Each piece appears once. Soft, even, neutral daylight from directly above, gentle natural shadows, true-to-life colour and texture. Clean, crisp, high-resolution photograph.
+A top-down flat-lay photograph of one complete outfit, laid out as a single dressed figure on a plain light stone-grey linen background, in a vertical 3:4 frame, like a wardrobe department continuity photograph. a plain light-grey hijab folded into a triangle at the top; a cream long-sleeve blouse; charcoal wide tailored trousers; black pointed flat shoes. A palette of grey, cream and charcoal. Each piece appears once. Soft, even, neutral daylight from directly above, gentle natural shadows, true-to-life colour and texture. Clean, crisp, high-resolution photograph.
 ```
 **الشيت** (16:9)
 ```text
