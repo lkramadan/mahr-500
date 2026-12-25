@@ -11,3 +11,4 @@
 | خالد | ✅ معتمد (العيّنة 1)، اسمه بالمكتبة «Khaled - Mahr 500» | 74UISKnTVnUsq8SRwseQ |
 | رنا | ✅ معتمد (العيّنة 3)، اسمه بالمكتبة «Rana - Mahr 500» | QyR1gdaCac0wiXAncVCE |
 | دانا | ✅ معتمد (العيّنة 2)، اسمه بالمكتبة «Dana - Mahr 500» | YS5MLez3QFoqjmdzenbj |
+| سمر | ✅ معتمد (العيّنة 1). مش محفوظ بالمكتبة لأن الخانات ممتلئة (10/10)؛ جملها مقصوصة من `samar/samar_sample_1.mp3` | Hi4v4ZDTWQk6g4xfEzq9 (معرّف العيّنة) |
