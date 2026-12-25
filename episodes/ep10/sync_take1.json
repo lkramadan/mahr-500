@@ -1,0 +1,79 @@
+{
+ "video": "C:/Users/lkram/AppData/Local/Temp/claude/s/103043856233/scratchpad/tx/e10_t1.wav",
+ "dur": 30.04,
+ "vthr": -37,
+ "out": "audio/ep10/ep10_take1_sync.mp3",
+ "P": [
+  [
+   "C:/Users/lkram/AppData/Local/Temp/claude/s/103043856233/scratchpad/n/10_01_umm_fayez_thousand_a.wav",
+   0.0,
+   0.75,
+   0.38,
+   1.05
+  ],
+  [
+   "C:/Users/lkram/AppData/Local/Temp/claude/s/103043856233/scratchpad/n/10_01_umm_fayez_thousand_a.wav",
+   0.8,
+   1.95,
+   1.1,
+   1.98
+  ],
+  [
+   "C:/Users/lkram/AppData/Local/Temp/claude/s/103043856233/scratchpad/n/10_01_umm_fayez_thousand_a.wav",
+   1.98,
+   3.5,
+   2.0,
+   2.95
+  ],
+  [
+   "C:/Users/lkram/AppData/Local/Temp/claude/s/103043856233/scratchpad/n/10_02_firas_toldyou_a.wav",
+   0.0,
+   0.8,
+   3.6,
+   4.25
+  ],
+  [
+   "C:/Users/lkram/AppData/Local/Temp/claude/s/103043856233/scratchpad/n/10_02_firas_toldyou_a.wav",
+   0.82,
+   3.0,
+   4.27,
+   5.6
+  ],
+  [
+   "C:/Users/lkram/AppData/Local/Temp/claude/s/103043856233/scratchpad/n/10_03_customer_tag_a.wav",
+   0.85,
+   2.45,
+   17.8,
+   19.98
+  ],
+  [
+   "C:/Users/lkram/AppData/Local/Temp/claude/s/103043856233/scratchpad/n/10_03_customer_tag_a.wav",
+   2.46,
+   4.6,
+   20.05,
+   21.32
+  ],
+  [
+   "C:/Users/lkram/AppData/Local/Temp/claude/s/103043856233/scratchpad/n/10_03_customer_tag_a.wav",
+   4.85,
+   5.85,
+   21.4,
+   22.1
+  ],
+  [
+   "C:/Users/lkram/AppData/Local/Temp/claude/s/103043856233/scratchpad/n/10_03_customer_tag_a.wav",
+   6.15,
+   9.4,
+   22.2,
+   25.1
+  ]
+ ],
+ "R": [
+  [
+   "C:/Users/lkram/AppData/Local/Temp/claude/s/103043856233/scratchpad/n/10_03_customer_tag_a.wav",
+   0.0,
+   0.7,
+   14.75
+  ]
+ ]
+}

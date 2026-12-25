@@ -12,6 +12,7 @@
 | 6 | `ep06_final.mp4` | 42.5 ث | `episodes/ep06/videos/final_v4/ep06_full_v4.mp4` (الصالون من Cinema Studio 4.0 دراما ومشهد السيارة من Happy Wan، أصواتنا من ElevenLabs مزامنة مع الفيديو، ثيم المسلسل ومؤثرات Epidemic Sound، ✅ معتمدة) |
 | 7 | `ep07_final.mp4` | 36.8 ث | `episodes/ep07/videos/final_v1/ep07_full_v1.mp4` (الكافيه من Happy Wan، أصواتنا من ElevenLabs مزامنة مع الفيديو ما عدا جملة «أنا مخطوبة لواحد في دبي» بصوت الفيديو، ثيم المسلسل ومؤثرات Epidemic Sound، ✅ معتمدة) |
 | 9 | `ep09_final.mp4` | 43.9 ث | `episodes/ep09/videos/final_v1/ep09_full_v1.mp4` (الليل من Happy Wan والمحل من Cinema Studio 4.0 دراما، أصواتنا من ElevenLabs مزامنة مع الفيديو، شاشات الموبايل، ثيم المسلسل ومؤثرات Epidemic Sound، ✅ معتمدة) |
+| 10 | `ep10_final.mp4` | 54.8 ث | `episodes/ep10/videos/final_v1/ep10_full_v1.mp4` (المحل من Cinema Studio 4.0 دراما والمحل الفاضي من Happy Wan، أصواتنا من ElevenLabs مزامنة مع الفيديو، شاشات الموبايل، ثيم المسلسل ومؤثرات Epidemic Sound، ✅ معتمدة) |
 
 الشخصيات المعتمدة: `references/` (الشيتات). الأصوات المعتمدة: `audio/voices/README.md`.
 
