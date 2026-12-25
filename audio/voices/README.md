@@ -10,3 +10,4 @@
 | أم خالد | ✅ معتمد (العيّنة 1)، اسمه بالمكتبة «Umm Khaled - Mahr 500» | YicWVCzKZBmjcfFsB4WU |
 | خالد | ✅ معتمد (العيّنة 1)، اسمه بالمكتبة «Khaled - Mahr 500» | 74UISKnTVnUsq8SRwseQ |
 | رنا | ✅ معتمد (العيّنة 3)، اسمه بالمكتبة «Rana - Mahr 500» | QyR1gdaCac0wiXAncVCE |
+| دانا | ✅ معتمد (العيّنة 2)، اسمه بالمكتبة «Dana - Mahr 500» | YS5MLez3QFoqjmdzenbj |
