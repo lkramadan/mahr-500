@@ -128,3 +128,17 @@ Style: Warm naturalistic realism, modest family car driving through Zarqa in lat
 5.8-10s: silence. Umm Fayez looks ahead; Firas looks out of the side window; the street slides past.
 Audio: Low engine hum and road noise. Umm Fayez, puzzled: «لحقت تحسب إشي؟» The mirror clicks. Abu Fayez, flat and dry: «شغلها يختي.» Engine hum. No music.
 ```
+
+---
+
+## النتائج (Happy Wan، 1080×1920، 2026-12-25)
+
+| التيك | Job | الملف |
+|---|---|---|
+| 1 | 89c97685-a8c8-42b0-ba61-ef1f9508cdca | `episodes/ep02/videos/ep02_take1.mp4` |
+| 2 | d59bc1b7-a416-4385-806a-72433db91df2 | `episodes/ep02/videos/ep02_take2.mp4` |
+| 3 | 5c8d6380-3973-4bd4-8ee0-c705da21c85a | `episodes/ep02/videos/ep02_take3.mp4` |
+| 4 | 8be57ab5-cf0e-4b9b-b7e2-d9c664946d4b | `episodes/ep02/videos/ep02_take4.mp4` |
+| كاملة | — | `episodes/ep02/videos/ep02_full.mp4` (56 ث) |
+
+الفيديوهات مش بـgit (كبار). ملاحظة: بالتيك 1 والتيك 4 توقيت الكلام بالفيديو مش مطابق لملف الصوت تبعنا، يعني الموديل ممكن يكون عمل الصوت من عنده. التيك 2 والتيك 3 مطابقين.
