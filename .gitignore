@@ -50,3 +50,9 @@ audio/voices/layan/layan_sample_2.mp3
 episodes/ep06/images/take2_v5_*.png
 episodes/ep06/images/take2_start_frame_v5.png
 audio/ep07/lines/*_b.mp3
+
+# ep06: unpicked car frames, first voice mixes
+episodes/ep06/images/take2_start_frame_v[2-8].png
+episodes/ep06/images/take2_start_frame_v9_wider.png
+episodes/ep06/images/take2_start_frame.png
+episodes/ep06/images/ref_prius_*.jpg
