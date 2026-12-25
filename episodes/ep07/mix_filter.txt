@@ -1,0 +1,14 @@
+[1:v]fps=24,format=rgba,fade=t=in:st=0:d=0.3:alpha=1,fade=t=out:st=3.2:d=0.3:alpha=1,setpts=PTS-STARTPTS+1/TB[ti];
+[2:v]fps=24,scale=1080:1920,format=yuv420p,setpts=PTS-STARTPTS+32.7/TB[bi];
+[0:v]fps=24,tpad=stop_mode=clone:stop_duration=0.8[b0];
+[b0][ti]overlay=eof_action=pass[b1];
+[b1][bi]overlay=enable='between(t,32.7,33.89)':eof_action=pass,fade=t=out:st=36.3:d=0.5,setsar=1,format=yuv420p[v];
+[3:a]aresample=48000,aformat=channel_layouts=stereo,apad=whole_dur=36.84,asplit=2[vo][key];
+[4:a]atrim=20:56.84,asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo,volume=9dB,afade=t=in:d=0.3,afade=t=out:st=35.6:d=1.2[room];
+[5:a]atrim=0.33:0.75,asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo,volume=-6dB,adelay=500|500[shot];
+[6:a]aresample=48000,aformat=channel_layouts=stereo,volume=-10dB,asplit=2[q1][q2];
+[q1]adelay=30950|30950[pap];[q2]adelay=32700|32700[pap2];
+[7:a]atrim=0.65:3.4,asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo,volume=-6dB,afade=t=out:st=0.8:d=1.9,adelay=31750|31750[heel];
+[8:a]atrim=0:36.84,asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo,volume=-12dB,afade=t=in:d=0.4,afade=t=out:st=35:d=1.8[mu];
+[mu][key]sidechaincompress=threshold=0.03:ratio=4:attack=20:release=500[mud];
+[vo][room][shot][pap][pap2][heel][mud]amix=inputs=7:duration=first:normalize=0,alimiter=limit=0.9:level=false[a]
