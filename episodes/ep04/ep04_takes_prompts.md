@@ -5,9 +5,10 @@
 | التيك | المكان | المدة | فريم البداية | الصوت | الحالة |
 |---|---|---|---|---|---|
 | T1 | LOC_A محل حمزة | 13 ث | `images/take1_start_frame.png` (job 19b62042-fe56-471f-92c7-a359e2c6d7ac) | `audio/ep04/ep04_take1.mp3` | جاهز |
-| T2 | LOC_F صالون رنا | ~15 ث | `images/take2_start_frame.png` (job 6ad97d99-6ce0-4d33-9a30-54f50f666492) | ينتظر صوت رنا | ينتظر |
-| T3 | LOC_F صالون رنا | ~14 ث | آخر فريم من T2 | ينتظر صوت رنا | ينتظر |
-| T4 | LOC_E الدرج | 7 ث | فريم درج الحلقة 3 (job 47019ecd-dd9a-4929-967d-98c961a4170a)، نفس الزاوية للنكتة المتكررة | `audio/ep04/ep04_take4.mp3` | جاهز |
+| T2 | LOC_F صالون رنا | 30 ث (تيك واحد للصالون كله) | `images/take2_start_frame.png` (job 6ad97d99-6ce0-4d33-9a30-54f50f666492) | `audio/ep04/ep04_take2.mp3` | جاهز |
+| T3 | LOC_E الدرج | 7 ث | فريم درج الحلقة 3 (job 47019ecd-dd9a-4929-967d-98c961a4170a)، نفس الزاوية للنكتة المتكررة | `audio/ep04/ep04_take3.mp3` | جاهز |
+
+قاعدة: تيك واحد لكل مكان قد ما بنقدر (لحد 30 ث)، عشان نقلّل عدد التيكات. المجموع: 3 تيكات، 50 ث.
 
 ## المراجع
 
@@ -27,9 +28,9 @@
 |---|---|---|---|
 | 01_firas_found_a | فراس | لقيتها يمّا! … قلتلك لسا في بنات بيفهموا. | 11.1 ث |
 | 02_firas_awareness_a | فراس | عجبني وعيك يا رنا، بنات هالأيام كلهم طمّاعات. | 4.2 ث |
-| 03_rana_gold | رنا | تسلم يا فراس… خمسمية ليرة ذهب، مش دينار. | ينتظر |
+| 03_rana_gold_a | رنا | تسلم يا فراس… خمسمية ليرة ذهب، مش دينار. | 7.3 ث |
 | 04_firas_gold_a | فراس | خمسمية ليرة ذهب؟! هدول حقّ عمارة بالزرقا! | 3.7 ث |
-| 05_rana_strap | رنا | يا حرام، إنت فكّرتهم دنانير؟ … علّاقة الشنطة. | ينتظر |
+| 05_rana_strap_a | رنا (بتبلّش بضحكة) | يا حرام، إنت فكّرتهم دنانير؟ … علّاقة الشنطة. | 7.4 ث |
 | 06_abu_fayez_a | أبو فايز | يلا يا جماعة، قبل ما تطلب حقّ القهوة بالذهب. | 3.4 ث |
 | 07_umm_fayez_a | أم فايز (همس، +6 dB) | سيبك منها يمّا… بس والله شنطتها حلوة. | 3.9 ث |
 
@@ -49,17 +50,27 @@ Static camera, eye-level, exactly the framing of @Image 3 start frame: the furni
 Only Firas speaks; lips move only on his line, in sync with @Audio 1. Umm Fayez's mouth stays closed. Warm chandelier light, natural grade, film grain. No music.
 ```
 
-## T2 — صالون رنا (ينتظر صوت رنا)
+## T2 — صالون رنا (30 ث، تيك واحد)
 
 Images: @Image 1 Firas, @Image 2 Umm Fayez, @Image 3 Abu Fayez, @Image 4 Rana sheet, @Image 5 start frame. Audio: @Audio 1.
 
-الفعل: فراس قاعد رجل على رجل بفنجان القهوة بيقول جملته بثقة → رنا بابتسامة باردة، الشنطة على حضنها، بترد بجملة «الليرة الذهب». التوقيتات بتنكتب بعد ما نثبّت صوت رنا.
+```
+Static camera, eye-level wide shot, exactly the framing of @Image 5 start frame for the whole take: the bright luxurious modern salon. On the cream sofa from left to right: Abu Fayez (@Image 3), stiff; Umm Fayez (@Image 2), handbag on her lap; Firas (@Image 1), leaning back with one leg crossed over the other, a small gilded coffee cup in his hand. On the cream armchair on the right: Rana (@Image 4), the black quilted handbag with the gold chain and small gold charm on her lap.
+0–1 s: Firas sips his coffee, smug.
+1–5.2 s: Firas speaks the first line of @Audio 1 to Rana, gesturing with the cup, very pleased with himself. Umm Fayez nods proudly.
+5.2–6 s: Rana gives a cool, polite smile and smooths the handbag on her lap.
+6–13.3 s: Rana speaks the second line of @Audio 1, calm and sweet, looking straight at Firas. Firas's smile freezes; Abu Fayez slowly turns his head towards her; Umm Fayez's eyes widen.
+13.3–14.4 s: Firas chokes on his coffee, coughing, the cup rattling on its saucer.
+14.4–18.1 s: Firas leans forward and speaks the third line of @Audio 1, shocked, voice cracking.
+18.1–18.6 s: Rana tilts her head, amused.
+18.6–26 s: Rana laughs softly, then speaks the fourth line of @Audio 1 while patting the handbag with her long nude nails and touching the small gold charm on its strap.
+26–26.3 s: Abu Fayez puts his cup down on the marble table.
+26.3–29.7 s: Abu Fayez stands up first and speaks the fifth line of @Audio 1, dry and decisive, motioning to his wife and son to get up. Umm Fayez rises, still glancing at the handbag.
+29.7–30 s: Firas stands up slowly, deflated.
+Speaking order: Firas, Rana, Firas, Rana, Abu Fayez. Each person's lips move only during their own lines, in sync with @Audio 1. Umm Fayez keeps her mouth closed. Soft window daylight plus warm chandelier light, natural grade, film grain. No music.
+```
 
-## T3 — صالون رنا (ينتظر صوت رنا، فريم البداية = آخر فريم T2)
-
-الفعل: فراس بيشرق بالقهوة وبيصرخ «خمسمية ليرة ذهب؟!» → رنا بتضحك وبتطبطب على شنطتها وبتقول جملة العلّاقة → أبو فايز أول واحد بيوقف وبيقول «يلا يا جماعة…».
-
-## T4 — الدرج (7 ث)
+## T3 — الدرج (7 ث)
 
 Images: @Image 1 Firas, @Image 2 Umm Fayez, @Image 3 Abu Fayez, @Image 4 start frame. Audio: @Audio 1.
 

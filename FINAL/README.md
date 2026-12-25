@@ -7,6 +7,6 @@
 | 1 | `ep01_final.mp4` | 69.9 ث | مونتاج After Effects (`ae/EP01.mp4`) |
 | 2 | `ep02_final.mp4` | 56.2 ث | `episodes/ep02/videos/final/ep02_full_final_sfx.mp4` (حوار + مؤثرات) |
 | 3 | `ep03_final.mp4` | 53.2 ث | `episodes/ep03/videos/ep03_full.mp4` |
-| 4 | — | — | قيد التحضير |
+| 4 | — | — | صوت التيكات والبرومبتات جاهزين، الفيديو لسا ما انعمل |
 
 الشخصيات المعتمدة: `references/` (الشيتات). الأصوات المعتمدة: `audio/voices/README.md`.
