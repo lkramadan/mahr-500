@@ -108,3 +108,8 @@ Only Umm Fayez speaks, in a soft whisper; lips move only on her line, in sync wi
 - الموديل قطّع على 6 لقطات (2.0، 5.6، 7.9، 14.0، 20.2، 25.7 ث)، فأصواتنا انحطت على توقيت كلام الفيديو: فراس 2.2، رنا 7.6، فراس 15.2، رنا 19.3، أبو فايز 26.6 (`audio/ep04/ep04_take2_cinema_voices.mp3`).
 - المؤثرات (Epidemic Sound عبر Higgsfield) بـ`audio/ep04/sfx/`: shop_tone للمحل، room_tone للصالون مع رشفة القهوة 1.0 ث والكحّة 14.0 ث والفنجان عالصحن 26.0 ث، وstairs_down للدرج.
 - الحلقة: `episodes/ep04/videos/final_v2/ep04_full_v2_sfx.mp4` (50.1 ث)، ومنسوخة لـ`FINAL/ep04_final.mp4`. النسخة الأولى ضلّت بـ`videos/final/`.
+
+## النسخة 3 (✅ معتمدة): مزامنة الصوت جملة بجملة
+- قرينا توقيت كل كلمة بكلام الفيديو (faster-whisper)، وكل مقطع من جملنا انحط على بداية ونهاية نفس المقطع بالفيديو، مع تسريع أو تبطيء بين 0.8 و1.3.
+- الملفات: `audio/ep04/ep04_take1_sync.mp3`، `ep04_take2_sync.mp3`، `ep04_take3_sync.mp3`. المؤثرات نفسها.
+- الحلقة: `episodes/ep04/videos/final_v3/ep04_full_v3_sfx.mp4` (50.1 ث) ومنسوخة لـ`FINAL/ep04_final.mp4`.
