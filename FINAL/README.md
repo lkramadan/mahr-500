@@ -11,3 +11,5 @@
 | 5 | `ep05_final.mp4` | 40.0 ث | `episodes/ep05/videos/final_v4/ep05_full_v4.mp4` (بيت دانا من Cinema Studio 4.0 دراما والدرج من Happy Wan، أصواتنا من ElevenLabs مزامنة مع الفيديو، بيانو هادي من ElevenLabs Music ومؤثرات Epidemic Sound، ✅ معتمدة) |
 
 الشخصيات المعتمدة: `references/` (الشيتات). الأصوات المعتمدة: `audio/voices/README.md`.
+
+ثيم المسلسل المعتمد: `series_theme.mp3` (كلارينيت مرح، سيتكوم، 45 ث، من ElevenLabs Music، ✅ معتمد 2026-12-25). النسخة الأصلية: `audio/series_theme_clarinet.mp3`. بينستخدم من الحلقة 6 وطالع، واطي تحت الحوار.

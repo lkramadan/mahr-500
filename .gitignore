@@ -39,3 +39,6 @@ audio/ep06/lines/*_b.mp3
 audio/voices/samar/samar_sample_2.mp3
 audio/voices/samar/samar_sample_3.mp3
 episodes/ep06/images/*_v1.png
+
+# music themes: only the picked one gets pushed
+audio/themes/
