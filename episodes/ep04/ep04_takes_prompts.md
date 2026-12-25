@@ -102,3 +102,9 @@ Only Umm Fayez speaks, in a soft whisper; lips move only on her line, in sync wi
 - T1 وT3: صوت التيك كامل من الثانية صفر.
 - T2: كل جملة انحطت على مكان بداية الكلام بالفيديو، لأن Happy Wan عمل الحوار أقصر من صوتنا. التوقيتات: فراس 2.07، رنا 6.18، فراس 13.6، رنا 17.58، أبو فايز 26.03. الملف `audio/ep04/ep04_take2_synced.mp3`.
 - الحلقة كاملة: `videos/final/ep04_full_final.mp4` (50.1 ث)، ونسخة منها بـ `FINAL/ep04_final.mp4`.
+
+## النسخة 2 (✅ معتمدة): الصالون من Cinema Studio
+- لقطة الصالون انعملت من جديد على **Cinema Studio 4.0** (نوع Drama، إيقاع Calm، إضاءة Window)، 30 ث، 1080p، 480 كريدت. الجوب: `200188bd-54d0-4016-b91a-a1a086acfa02`. نفس البرومبت والمراجع تبعون التيك 2، والفريم 6ad97d99 كإطار بداية.
+- الموديل قطّع على 6 لقطات (2.0، 5.6، 7.9، 14.0، 20.2، 25.7 ث)، فأصواتنا انحطت على توقيت كلام الفيديو: فراس 2.2، رنا 7.6، فراس 15.2، رنا 19.3، أبو فايز 26.6 (`audio/ep04/ep04_take2_cinema_voices.mp3`).
+- المؤثرات (Epidemic Sound عبر Higgsfield) بـ`audio/ep04/sfx/`: shop_tone للمحل، room_tone للصالون مع رشفة القهوة 1.0 ث والكحّة 14.0 ث والفنجان عالصحن 26.0 ث، وstairs_down للدرج.
+- الحلقة: `episodes/ep04/videos/final_v2/ep04_full_v2_sfx.mp4` (50.1 ث)، ومنسوخة لـ`FINAL/ep04_final.mp4`. النسخة الأولى ضلّت بـ`videos/final/`.
