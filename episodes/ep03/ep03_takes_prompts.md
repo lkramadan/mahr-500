@@ -11,7 +11,7 @@
 
 **الترتيب بالصالون من الشمال لليمين، وما بيتغيّر:** أم خالد عالكرسي · عالكنباية فراس، أم فايز، أبو فايز · أبو خالد عالكرسي اليمين. الباب الجانبي ورا أبو خالد (منه بيطلّ خالد). صحن البقلاوة قدّام فراس من أوّل الحلقة.
 
-**الأوقات بالتيكات 2 و3 مبدئية** لحد ما نعتمد أصوات أبو خالد وأم خالد وخالد، وبعدها بتنضبط على ملفات الصوت.
+**الأوقات بكل التيكات مضبوطة على ملفات الصوت.**
 
 ---
 
@@ -27,7 +27,9 @@
 | فريم بداية التيك 1 | ✅ `episodes/ep03/images/take1_start_frame.png` (job 8f626e97-1e82-4ad6-a3f5-8f799825f245) |
 | فريم بداية التيك 4 | ✅ `episodes/ep03/images/take4_start_frame.png` (job 47019ecd-dd9a-4929-967d-98c961a4170a) |
 | جملة فراس وجملة أم فايز | ✅ `audio/ep03/lines/01_firas_a/b.mp3` · `08_umm_fayez_a/b.mp3` |
-| أصوات أبو خالد وأم خالد وخالد | ⏳ 3 عيّنات لكل واحد بـ`audio/voices/`، بستنى اختيارك |
+| أصوات أبو خالد وأم خالد وخالد | ✅ العيّنة 1 للثلاثة (أبو خالد nF8uEG1ldEtsWrZz2IYW · أم خالد YicWVCzKZBmjcfFsB4WU · خالد 74UISKnTVnUsq8SRwseQ) |
+| كل جمل الحلقة | ✅ `audio/ep03/lines/` (المستعمل: نسخة a، وأم فايز نسخة b مرفوعة +6 dB) |
+| ملفات صوت التيكات | ✅ `audio/ep03/ep03_take1..4.mp3` |
 
 ---
 
@@ -47,33 +49,33 @@ Style: Warm naturalistic realism, heavy formal old-fashioned salon in Zarqa, dim
 Audio: Wall clock ticking. Firas, polite: «عمي، إحنا شباب بدنا الستر، ومشيت عَ مبادرة بدنا نتجوز: خمسمية مقدّم وخمسمية مؤخّر.» Clock ticking. No music.
 ```
 
-### التيك 2: سعر اليوم بالحسبة (18 ث، أوقات مبدئية)
+### التيك 2: سعر اليوم بالحسبة (18 ث)
 **الصور:** 1 فراس · 2 أم فايز · 3 أبو فايز · 4 أبو خالد · 5 أم خالد · 6 خالد · 7 الصالون · 8 **آخر فريم من فيديو التيك 1**
 ```text
 @Image 1 Firas, @Image 2 Umm Fayez, @Image 3 Abu Fayez, @Image 4 Abu Khaled, @Image 5 Umm Khaled, @Image 6 Khaled, @Image 7 formal salon, @Image 8 start frame. @Audio 1 is the complete dialogue track.
 Use @Image 8 as the exact first frame of the video: same framing, positions and lighting. The character images are only for faces and clothes, @Image 7 is only for the location. Use @Audio 1 for all the speech: same voices, same words, same timing, with accurate lip sync; only the named speaker moves their lips.
 Style: Warm naturalistic realism, heavy formal old-fashioned salon in Zarqa, dim lamplight, 35mm, gentle film grain, deadpan social comedy. Camera: completely static locked-off tripod shot for the whole video, no push-in, no pan, no zoom, no cuts. One continuous 18-second take. The seated positions never change.
 0-5s: complete silence. Abu Khaled (@Image 4) stares at Firas without blinking, only his prayer beads click. Firas (@Image 1) keeps smiling, the smile slowly stiffening.
-5-6s: Abu Khaled, without looking away from Firas, calls out loudly towards the side door.
-6-7s: the side door behind Abu Khaled opens and Khaled (@Image 6) leans in, half asleep, one hand on the door.
-7-7.8s: Khaled answers.
+5-6.1s: Abu Khaled, without looking away from Firas, calls out loudly towards the side door.
+6.1-7s: the side door behind Abu Khaled opens and Khaled (@Image 6) leans in, half asleep, one hand on the door.
+7-8.1s: Khaled answers.
 8.3-11.3s: Abu Khaled asks him, still staring at Firas.
-11.8-14s: Khaled answers casually and stays leaning in the doorway.
-14-18s: silence. Firas's eyes move up as he does the sum in his head; Umm Fayez glances at him; Abu Fayez closes his eyes for a second.
+11.8-14.4s: Khaled answers casually and stays leaning in the doorway.
+14.4-18s: silence. Firas's eyes move up as he does the sum in his head; Umm Fayez glances at him; Abu Fayez closes his eyes for a second.
 Audio: Prayer beads clicking, clock ticking. Abu Khaled, loud: «يا خالد!» Door opens. Khaled, sleepy: «نعم يابا؟» Abu Khaled, flat: «قديش سعر الخروف البلدي اليوم بالحسبة؟» Khaled: «حوالي 350 دينار يابا.» Clock ticking. No music.
 ```
 
-### التيك 3: صحن البقلاوة (14 ث، أوقات مبدئية)
+### التيك 3: صحن البقلاوة (14 ث)
 **الصور:** 1 فراس · 2 أم فايز · 3 أبو فايز · 4 أبو خالد · 5 أم خالد · 6 خالد · 7 الصالون · 8 **آخر فريم من فيديو التيك 2**
 ```text
 @Image 1 Firas, @Image 2 Umm Fayez, @Image 3 Abu Fayez, @Image 4 Abu Khaled, @Image 5 Umm Khaled, @Image 6 Khaled, @Image 7 formal salon, @Image 8 start frame. @Audio 1 is the complete dialogue track.
 Use @Image 8 as the exact first frame of the video: same framing, positions and lighting. The character images are only for faces and clothes, @Image 7 is only for the location. Use @Audio 1 for all the speech: same voices, same words, same timing, with accurate lip sync; only the named speaker moves their lips.
 Style: Warm naturalistic realism, heavy formal old-fashioned salon in Zarqa, dim lamplight, 35mm, gentle film grain, deadpan social comedy. Camera: completely static locked-off tripod shot for the whole video, no push-in, no pan, no zoom, no cuts. One continuous 14-second take. The seated positions never change; Khaled stays leaning in the side doorway.
 0-0.8s: Abu Khaled (@Image 4) slowly turns his whole body towards Firas (@Image 1).
-0.8-4.5s: Abu Khaled speaks to Firas, slow and heavy.
-4.5-5.3s: Firas freezes with a piece of baklava halfway to his mouth.
-5.3-9.5s: Umm Khaled (@Image 5) leans over and slides the baklava plate out from under Firas's hand towards herself, and speaks to him with a tight polite smile. Firas is left holding one piece.
-9.5-14s: silence. Umm Fayez (@Image 2) stands up and pulls Firas by the sleeve; Abu Fayez (@Image 3) is already standing. Firas looks at the piece of baklava in his hand.
+0.8-5s: Abu Khaled speaks to Firas, slow and heavy.
+5-5.5s: Firas freezes with a piece of baklava halfway to his mouth.
+5.5-9.3s: Umm Khaled (@Image 5) leans over and slides the baklava plate out from under Firas's hand towards herself, and speaks to him with a tight polite smile. Firas is left holding one piece.
+9.3-14s: silence. Umm Fayez (@Image 2) stands up and pulls Firas by the sleeve; Abu Fayez (@Image 3) is already standing. Firas looks at the piece of baklava in his hand.
 Audio: Abu Khaled, slow: «يعني إنت جاي تشتري بنتي بسعر خروف ونص يا ابني؟» The silver plate scrapes on the wooden table. Umm Khaled, tight and polite: «قوم يا خالتو، الله يسهّل عليك، البقلاوة إلنا.» Clock ticking. No music.
 ```
 
