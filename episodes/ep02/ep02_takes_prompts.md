@@ -1,14 +1,14 @@
-# الحلقة 2: حسبة المحاسبة (4 تيكات، حوالي 60 ث)
+# الحلقة 2: حسبة المحاسبة (4 تيكات، 56 ث)
 
 **الموديل:** Seedance 2.6 على Higgsfield · omni reference · 9:16 · الصوت ON
 كل تيك = صور المراجع + فريم البداية + ملف صوته كـ Audio 1. **الكاميرا ثابتة**، بدون قطعات.
 
 | التيك | المشهد | المكان | المدة | الصوت |
 |---|---|---|---|---|
-| 1 | بصالون دار هبة | الصالون | ~15 ث | `audio/ep02/ep02_take1.mp3` (بعد ما نختار صوت هبة) |
-| 2 | الراتب | الصالون | ~18 ث | `audio/ep02/ep02_take2.mp3` |
-| 3 | حسبة هبة | الصالون | ~13 ث | `audio/ep02/ep02_take3.mp3` |
-| 4 | بالسيارة | سيارة أبو فايز | ~10 ث | `audio/ep02/ep02_take4.mp3` |
+| 1 | بصالون دار هبة | الصالون | 15 ث | `audio/ep02/ep02_take1.mp3` |
+| 2 | الراتب | الصالون | 18 ث | `audio/ep02/ep02_take2.mp3` |
+| 3 | حسبة هبة | الصالون | 13 ث | `audio/ep02/ep02_take3.mp3` |
+| 4 | بالسيارة | سيارة أبو فايز | 10 ث | `audio/ep02/ep02_take4.mp3` |
 
 **الأماكن بالصالون (شمال ← يمين):** هبة على الكرسي · فراس · أم فايز · أبو فايز، ثابتة بالتيكات 1–3.
 **بالسيارة (من قدّام الزجاج):** أبو فايز سايق (يمين الكادر)، أم فايز جنبه (شمال الكادر)، فراس بالنص ورا.
@@ -63,4 +63,66 @@ Vertical 9:16 photo, static eye-level shot straight through the front windscreen
 ---
 
 ## الفيديوهات
-برومبتات التيكات الأربعة بتنكتب بعد ما نختار صوت هبة وأبو فايز ونركّب ملفات الصوت، عشان التوقيتات تطلع مظبوطة على الثانية.
+
+**قواعد كل التيكات:** الكاميرا ثابتة، بدون قطعات. الصوت من ملف التيك كـ Audio 1. بالمونتاج، حطّ سطر التعريف «هبة — محاسبة» أوّل التيك 1.
+
+### التيك 1: بصالون دار هبة (15 ث)
+**الصور:** 1 فراس · 2 أم فايز · 3 أبو فايز · 4 هبة · 5 الصالون · 6 فريم بداية التيك 1 — **الصوت:** `audio/ep02/ep02_take1.mp3`
+```text
+@Image 1 Firas, @Image 2 Umm Fayez, @Image 3 Abu Fayez, @Image 4 Heba, @Image 5 guest salon, @Image 6 start frame. @Audio 1 is the complete dialogue track.
+Use @Image 6 as the exact first frame of the video: same framing, positions and lighting. The character images are only for faces and clothes, @Image 5 is only for the location. Use @Audio 1 for all the speech: same voices, same words, same timing, with accurate lip sync; only the named speaker moves their lips.
+Style: Warm naturalistic realism, tidy family guest salon in Zarqa, soft afternoon window light, 35mm, gentle film grain, deadpan social comedy. Camera: completely static locked-off tripod shot for the whole video, no push-in, no pan, no zoom, no cuts. One continuous 15-second take. From left to right the positions never change: Heba on the armchair, then on the sofa Firas, Umm Fayez, Abu Fayez.
+0-0.8s: Heba (@Image 4) pours coffee into a small cup; Firas (@Image 1) takes a cup before anyone else.
+0.8-8.2s: Firas speaks to Heba like a man making a generous offer, one hand on his chest; Umm Fayez (@Image 2) nods proudly at every word; Abu Fayez (@Image 3) stares ahead without expression, cup in hand.
+8.2-10s: Heba calmly sets the brass coffee pot down on the table.
+10-12.9s: Heba looks straight at Firas and speaks, polite and composed.
+12.9-15s: Firas smiles, pleased with himself; everyone holds still.
+Set: cream armchair on the left, cream sofa on the right, low wooden table with a brass coffee pot, small white cups and a plate of dates, grey-blue curtains.
+Audio: Coffee pouring. Firas, confident: «أنا شفت مبادرة الشباب، وحبيت أحكيها من أوّلها. اللي بقدر عليه خمسمية مقدّم وخمسمية مؤخّر.» The coffee pot touches the table. Heba, calm: «منيح إنّك واضح. شو حابّ تعرف عنّي؟» Quiet room tone. No music.
+```
+
+### التيك 2: الراتب (18 ث)
+**الصور:** 1 فراس · 2 أم فايز · 3 أبو فايز · 4 هبة · 5 الصالون · 6 **آخر فريم من فيديو التيك 1** — **الصوت:** `audio/ep02/ep02_take2.mp3`
+```text
+@Image 1 Firas, @Image 2 Umm Fayez, @Image 3 Abu Fayez, @Image 4 Heba, @Image 5 guest salon, @Image 6 start frame. @Audio 1 is the complete dialogue track.
+Use @Image 6 as the exact first frame of the video: same framing, positions and lighting. The character images are only for faces and clothes, @Image 5 is only for the location. Use @Audio 1 for all the speech: same voices, same words, same timing, with accurate lip sync; only the named speaker moves their lips.
+Style: Warm naturalistic realism, tidy family guest salon in Zarqa, soft afternoon window light, 35mm, gentle film grain, deadpan social comedy. Camera: completely static locked-off tripod shot for the whole video, no push-in, no pan, no zoom, no cuts. One continuous 18-second take. From left to right the positions never change: Heba on the armchair, then on the sofa Firas, Umm Fayez, Abu Fayez.
+0.6-1.6s: Firas (@Image 1), coffee cup in hand, asks Heba a casual question.
+2.4-3.4s: Heba (@Image 4) answers in one calm word.
+3.4-4.4s: Firas's face lights up, he sits up straighter.
+4.4-9.9s: Firas speaks with delight, then adds the rest as if it were obvious, pleased with himself; Umm Fayez (@Image 2) nods along; Abu Fayez (@Image 3) does not move.
+9.9-12.2s: silence. Heba waits, perfectly still, looking at Firas as if he might continue. He does not. She blinks once.
+12.2-15.9s: Heba asks her question quietly and evenly, without a smile.
+15.9-18s: Firas keeps smiling, not understanding; everyone holds still.
+Set: cream armchair on the left, cream sofa on the right, low wooden table with a brass coffee pot, small white cups and a plate of dates, grey-blue curtains.
+Audio: Firas: «شو بتشتغلي؟» Heba: «محاسبة.» Firas, delighted: «ممتاز، راتبك بساعد بالبيت. بس بعد العرس بفضّل مرَتي تقعد بالدار.» Two seconds of silence. Heba, calm: «طيب، إذا قعدت بالدار، من وين بضلّ ينزل الراتب؟» Quiet room tone. No music.
+```
+
+### التيك 3: حسبة هبة (13 ث)
+**الصور:** 1 فراس · 2 أم فايز · 3 أبو فايز · 4 هبة · 5 الصالون · 6 **آخر فريم من فيديو التيك 2** — **الصوت:** `audio/ep02/ep02_take3.mp3`
+```text
+@Image 1 Firas, @Image 2 Umm Fayez, @Image 3 Abu Fayez, @Image 4 Heba, @Image 5 guest salon, @Image 6 start frame. @Audio 1 is the complete dialogue track.
+Use @Image 6 as the exact first frame of the video: same framing, positions and lighting. The character images are only for faces and clothes, @Image 5 is only for the location. Use @Audio 1 for all the speech: same voices, same words, same timing, with accurate lip sync; only the named speaker moves their lips.
+Style: Warm naturalistic realism, tidy family guest salon in Zarqa, soft afternoon window light, 35mm, gentle film grain, deadpan social comedy. Camera: completely static locked-off tripod shot for the whole video, no push-in, no pan, no zoom, no cuts. One continuous 13-second take. From left to right the positions never change: Heba on the armchair, then on the sofa Firas, Umm Fayez, Abu Fayez.
+0-0.8s: Firas (@Image 1) twirls his empty coffee cup between his fingers.
+0.8-4.1s: Firas speaks with a confident smile, waving the detail away with the cup.
+4.1-6.8s: silence. Heba (@Image 4) leans forward and calmly takes the empty cup out of his hand, puts it on the tray. Firas's hand stays in the air for a moment. Umm Fayez (@Image 2) stops smiling. Abu Fayez (@Image 3) puts his own cup down.
+6.8-10.4s: Heba speaks to Firas, polite and final.
+10.4-13s: silence. Firas looks at his empty hand; nobody moves.
+Set: cream armchair on the left, cream sofa on the right, low wooden table with a brass coffee pot, a tray, small white cups and a plate of dates, grey-blue curtains.
+Audio: Firas, smiling: «هاي التفاصيل إنتِ أدرى فيها، إنتِ المحاسبة.» A cup set down on the tray. Heba, calm and polite: «حسبتها يا فراس. الله يبعثلك بنت الحلال.» Silence. No music.
+```
+
+### التيك 4: بالسيارة (10 ث)
+**الصور:** 1 فراس · 2 أم فايز · 3 أبو فايز · 4 السيارة · 5 فريم بداية التيك 4 — **الصوت:** `audio/ep02/ep02_take4.mp3`
+```text
+@Image 1 Firas, @Image 2 Umm Fayez, @Image 3 Abu Fayez, @Image 4 car interior, @Image 5 start frame. @Audio 1 is the complete dialogue track.
+Use @Image 5 as the exact first frame of the video: same framing, positions and lighting. The character images are only for faces and clothes, @Image 4 is only for the car. Use @Audio 1 for all the speech: same voices, same words, same timing, with accurate lip sync; only the named speaker moves their lips.
+Style: Warm naturalistic realism, modest family car driving through Zarqa in late afternoon, 35mm, gentle film grain, deadpan social comedy. Camera: completely static, fixed on the bonnet, looking straight in through the windscreen for the whole video, no cuts. One continuous 10-second take. Abu Fayez drives on the RIGHT of the frame, Umm Fayez in the front passenger seat on the LEFT, Firas in the middle of the back seat.
+0-1s: the car drives; Firas (@Image 1) sits slumped and silent.
+1-2.4s: Umm Fayez (@Image 2) turns to her husband, puzzled, and asks.
+2.4-4.6s: Abu Fayez (@Image 3), eyes on the road, reaches up and tilts the rear-view mirror back into place; Firas's face shows in it for a second.
+4.6-5.8s: Abu Fayez answers flatly, without looking at anyone.
+5.8-10s: silence. Umm Fayez looks ahead; Firas looks out of the side window; the street slides past.
+Audio: Low engine hum and road noise. Umm Fayez, puzzled: «لحقت تحسب إشي؟» The mirror clicks. Abu Fayez, flat and dry: «شغلها يختي.» Engine hum. No music.
+```
