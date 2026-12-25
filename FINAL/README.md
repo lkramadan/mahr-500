@@ -8,5 +8,6 @@
 | 2 | `ep02_final.mp4` | 56.2 ث | `episodes/ep02/videos/final/ep02_full_final_sfx.mp4` (حوار + مؤثرات) |
 | 3 | `ep03_final.mp4` | 53.2 ث | `episodes/ep03/videos/final/ep03_full_final.mp4` (صوتنا من ElevenLabs فوق الفيديو) |
 | 4 | `ep04_final.mp4` | 50.1 ث | `episodes/ep04/videos/final_v3/ep04_full_v3_sfx.mp4` (لقطة الصالون من Cinema Studio 4.0 دراما، صوتنا مزامن جملة بجملة مع الفيديو من ElevenLabs ومؤثرات Epidemic Sound، ✅ معتمدة) |
+| 5 | `ep05_final.mp4` | 40.0 ث | `episodes/ep05/videos/final_v4/ep05_full_v4.mp4` (بيت دانا من Cinema Studio 4.0 دراما والدرج من Happy Wan، أصواتنا من ElevenLabs مزامنة مع الفيديو، بيانو هادي من ElevenLabs Music ومؤثرات Epidemic Sound، ✅ معتمدة) |
 
 الشخصيات المعتمدة: `references/` (الشيتات). الأصوات المعتمدة: `audio/voices/README.md`.

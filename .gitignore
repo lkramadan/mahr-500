@@ -26,3 +26,11 @@ audio/ep04/lines/*_b.mp3
 audio/ep05/lines/*_b.mp3
 audio/voices/dana/dana_sample_1.mp3
 audio/voices/dana/dana_sample_3.mp3
+
+# ep05: rejected takes, old music and intermediate syncs
+audio/ep05/lines/04_dana_when_[ace].mp3
+audio/ep05/lines/10_dana_phone_[acd].mp3
+audio/ep05/music/ep05_drama_comedy.mp3
+audio/ep05/*_sync.mp3
+audio/ep05/*_dsync.mp3
+audio/ep05/ep05_take2_v3.mp3
