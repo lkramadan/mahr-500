@@ -90,3 +90,19 @@ Style: Warm naturalistic realism, plain stairwell of an apartment building in Za
 4.7-8s: they keep walking down in silence; Firas nods slowly; Abu Fayez never looks back.
 Audio: Footsteps echoing on the stone stairs. Umm Fayez, whispering: «سيبك منهم يمّا، هدول مادّيين.» Footsteps. No music.
 ```
+
+---
+
+## النتائج (Happy Wan، 1080×1920)
+
+كل تيك بالصالون بلّش من آخر فريم بالتيك اللي قبله، عشان اللون والإضاءة يضلّوا ثابتين. التيك 4 بالدرج بلّش من فريمه الخاص لإنه مكان ثاني.
+
+| التيك | job | فريم البداية | ملاحظات |
+|---|---|---|---|
+| 1 | 0e1ab0ff-ca61-4f95-87c6-76041fb50fe9 | `take1_start_frame.png` | الكاميرا ثابتة، فراس بياخد البقلاوة وبيحكي |
+| 2 | 17d054ff-dfa1-4e94-99f2-dfecd05f6605 | `take1_last_frame.png` (media 5eae4e92-fb27-484e-9b97-7bc8f87aa451) | خالد بيطلّ من الباب الجانبي |
+| 3 | 0352f6ba-2b39-433e-bf19-f261afb26c57 | `take2_last_frame.png` (media 7f1f08a1-f758-4e26-81ff-6479a3c396b8) | أبو خالد بيوقف وبيمشي لنص الصالون (البرومبت كان بيقول بس يلفّ)، وأم خالد بتسحب الصحن |
+| 4 | 296960a1-7c50-40f7-bbe2-273953e22ea3 | `take4_start_frame.png` | نازلين عالدرج وأم فايز بتهمس |
+
+ملفات الصوت المرفوعة: T1 ee2f035c-cb2e-4065-ae1a-f8c4c9410b0c · T2 39a5ad7a-bfd5-473e-997c-b5d02083ab5d · T3 a96135bf-c987-47cb-91ea-4fbb28c48b39 · T4 f8cde227-8820-4c38-be82-c318bc29eda7.
+الفيديوهات بـ`episodes/ep03/videos/` (برّا git): ep03_take1..4.mp4 و ep03_full.mp4 (53.2 ث).
