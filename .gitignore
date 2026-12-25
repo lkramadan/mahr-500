@@ -1,1 +1,23 @@
 *.mp4
+
+# local only: After Effects project, rejected or not-yet-approved drafts
+ae/
+*_old.mp3
+audio/voices/firas/firas_sample_1.mp3
+audio/voices/firas/firas_sample_2.mp3
+audio/voices/hamza/hamza_sample_2.mp3
+audio/voices/hamza/hamza_sample_3.mp3
+audio/voices/umm_fayez/umm_fayez_sample_1.mp3
+audio/voices/umm_fayez/umm_fayez_sample_3.mp3
+audio/voices/heba/heba_sample_2.mp3
+audio/voices/heba/heba_sample_3.mp3
+audio/voices/abu_fayez/abu_fayez_sample_1.mp3
+audio/voices/abu_fayez/abu_fayez_sample_2.mp3
+audio/voices/abu_khaled/abu_khaled_sample_2.mp3
+audio/voices/abu_khaled/abu_khaled_sample_3.mp3
+audio/voices/umm_khaled/umm_khaled_sample_2.mp3
+audio/voices/umm_khaled/umm_khaled_sample_3.mp3
+audio/voices/khaled/khaled_sample_2.mp3
+audio/voices/khaled/khaled_sample_3.mp3
+audio/ep02/lines/10_abu_fayez_tagged_old.mp3
+audio/voices/rana/rana_sample_*.mp3
