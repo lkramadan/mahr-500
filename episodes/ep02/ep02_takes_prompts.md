@@ -23,7 +23,9 @@
 | شيت هبة | ✅ `references/06_heba.png` (Higgsfield job 42cdfb38-a0b9-44d8-96b0-d75b0abbeaa7) |
 | صالون دار هبة | ✅ `episodes/ep02/images/loc_heba_salon.png` (job 4bcd3346-2c25-4901-98c0-9798e0f63d99) |
 | سيارة أبو فايز من جوّا | ✅ `episodes/ep02/images/loc_abu_fayez_car.png` (job 6f651974-104c-4034-b5e5-34196df979c4) |
-| فريم بداية التيك 1 والتيك 4 | ❌ بعد ما يجهزوا اللي فوق |
+| فريم بداية التيك 1 | ✅ `episodes/ep02/images/take1_start_frame.png` (job 00673703-69de-4745-8236-99ec6256b8f5) |
+| فريم بداية التيك 4 | ✅ `episodes/ep02/images/take4_start_frame.png` (job 360ec8fd-e1d4-4a52-86c3-0917e6e5aa1b) |
+| شيت أبو فايز على الحساب الجديد | ✅ media e9c3999d-5153-4073-b37c-fa01a698424c |
 | فريم بداية التيك 2 و3 | آخر فريم من التيك اللي قبله |
 
 ### 1. شيت هبة
