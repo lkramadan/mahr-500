@@ -151,3 +151,11 @@ Audio: Low engine hum and road noise. Umm Fayez, puzzled: «لحقت تحسب إ
 - التيك 4: أم فايز 2.15، أبو فايز 4.60
 
 الحلقة كاملة: `final/ep02_full_final.mp4` (56 ث).
+
+### النسخة مع المؤثرات (Epidemic Sound عبر Higgsfield)
+الملفات بـ`audio/ep02/sfx/`: pour، pot_down، cup_tray، room_tone، car_drive.
+- التيك 1: جو الغرفة كامل، صبّ القهوة 0–2.2 ث، الدلّة عالطاولة 10.5 ث
+- التيك 2: جو الغرفة
+- التيك 3: جو الغرفة، فنجان أبو فايز 5.65 ث (خفيف)، الفنجان عالصينية 6.42 ث
+- التيك 4: صوت السيارة وهي ماشية كامل المشهد
+الحلقة: `episodes/ep02/videos/final/ep02_full_final_sfx.mp4`. نسخة الكلام بس ضلّت `ep02_full_final.mp4`.
