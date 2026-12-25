@@ -95,3 +95,10 @@ Only Umm Fayez speaks, in a soft whisper; lips move only on her line, in sync wi
 - الحلقة كاملة: `videos/ep04_full.mp4` (50.1 ث)، ونسخة منها بـ `FINAL/ep04_final.mp4`.
 - التكلفة: 200 كريدت.
 - مزامنة الشفايف ما انفحصت بالسمع.
+
+## الصوت النهائي (✅ معتمد)
+
+شلنا صوت الفيديو وحطينا مكانه صوتنا من ElevenLabs، والنسخ بمجلد `videos/final/`:
+- T1 وT3: صوت التيك كامل من الثانية صفر.
+- T2: كل جملة انحطت على مكان بداية الكلام بالفيديو، لأن Happy Wan عمل الحوار أقصر من صوتنا. التوقيتات: فراس 2.07، رنا 6.18، فراس 13.6، رنا 17.58، أبو فايز 26.03. الملف `audio/ep04/ep04_take2_synced.mp3`.
+- الحلقة كاملة: `videos/final/ep04_full_final.mp4` (50.1 ث)، ونسخة منها بـ `FINAL/ep04_final.mp4`.
