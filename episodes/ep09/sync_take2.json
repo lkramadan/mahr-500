@@ -1,0 +1,72 @@
+{
+ "video": "C:/Users/lkram/AppData/Local/Temp/claude/s/103043856233/scratchpad/tx/e9_t2.wav",
+ "dur": 30.04,
+ "vthr": -34,
+ "out": "audio/ep09/ep09_take2_sync.mp3",
+ "P": [
+  [
+   "C:/Users/lkram/AppData/Local/Temp/claude/s/103043856233/scratchpad/n/09_02_umm_fayez_house_a.wav",
+   0.0,
+   2.45,
+   12.3,
+   14.7
+  ],
+  [
+   "C:/Users/lkram/AppData/Local/Temp/claude/s/103043856233/scratchpad/n/09_03_firas_group_a.wav",
+   0.0,
+   1.5,
+   18.7,
+   20.12
+  ],
+  [
+   "C:/Users/lkram/AppData/Local/Temp/claude/s/103043856233/scratchpad/n/09_03_firas_group_a.wav",
+   1.6,
+   2.9,
+   20.15,
+   21.45
+  ],
+  [
+   "C:/Users/lkram/AppData/Local/Temp/claude/s/103043856233/scratchpad/n/09_04_hamza_please_a.wav",
+   0.0,
+   0.85,
+   21.7,
+   22.68
+  ],
+  [
+   "C:/Users/lkram/AppData/Local/Temp/claude/s/103043856233/scratchpad/n/09_04_hamza_please_a.wav",
+   1.0,
+   2.66,
+   22.7,
+   24.22
+  ],
+  [
+   "C:/Users/lkram/AppData/Local/Temp/claude/s/103043856233/scratchpad/n/09_04_hamza_please_a.wav",
+   2.68,
+   4.36,
+   24.25,
+   25.76
+  ],
+  [
+   "C:/Users/lkram/AppData/Local/Temp/claude/s/103043856233/scratchpad/n/09_04_hamza_please_a.wav",
+   4.38,
+   7.0,
+   25.78,
+   27.65
+  ],
+  [
+   "C:/Users/lkram/AppData/Local/Temp/claude/s/103043856233/scratchpad/n/09_05_firas_delivery_a.wav",
+   0.95,
+   2.4,
+   28.2,
+   29.15
+  ]
+ ],
+ "R": [
+  [
+   "C:/Users/lkram/AppData/Local/Temp/claude/s/103043856233/scratchpad/n/09_05_firas_delivery_a.wav",
+   0.0,
+   0.75,
+   27.55
+  ]
+ ]
+}
