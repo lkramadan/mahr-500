@@ -120,13 +120,14 @@ Audio: Firas, smiling: «هاي التفاصيل إنتِ أدرى فيها، إ
 ```text
 @Image 1 Firas, @Image 2 Umm Fayez, @Image 3 Abu Fayez, @Image 4 car interior, @Image 5 start frame. @Audio 1 is the complete dialogue track.
 Use @Image 5 as the exact first frame of the video: same framing, positions and lighting. The character images are only for faces and clothes, @Image 4 is only for the car. Use @Audio 1 for all the speech: same voices, same words, same timing, with accurate lip sync; only the named speaker moves their lips.
-Style: Warm naturalistic realism, modest family car driving through Zarqa in late afternoon, 35mm, gentle film grain, deadpan social comedy. Camera: completely static, fixed on the bonnet, looking straight in through the windscreen for the whole video, no cuts. One continuous 10-second take. Abu Fayez drives on the RIGHT of the frame, Umm Fayez in the front passenger seat on the LEFT, Firas in the middle of the back seat.
+Style: Warm naturalistic realism, modest family car driving slowly forward through a Zarqa street in late afternoon, 35mm, gentle film grain, deadpan social comedy. Camera: completely static, fixed on the bonnet, looking straight in through the windscreen for the whole video, no cuts. One continuous 10-second take. Abu Fayez drives on the RIGHT of the frame, Umm Fayez in the front passenger seat on the LEFT, Firas in the middle of the back seat. The car is moving: the street, buildings and trees behind the rear window slide slowly away.
 0-1s: the car drives; Firas (@Image 1) sits slumped and silent.
 1-2.4s: Umm Fayez (@Image 2) turns to her husband, puzzled, and asks.
-2.4-4.6s: Abu Fayez (@Image 3), eyes on the road, reaches up and tilts the rear-view mirror back into place; Firas's face shows in it for a second.
-4.6-5.8s: Abu Fayez answers flatly, without looking at anyone.
-5.8-10s: silence. Umm Fayez looks ahead; Firas looks out of the side window; the street slides past.
-Audio: Low engine hum and road noise. Umm Fayez, puzzled: «لحقت تحسب إشي؟» The mirror clicks. Abu Fayez, flat and dry: «شغلها يختي.» Engine hum. No music.
+2.4-4.6s: Abu Fayez (@Image 3) keeps both hands on the steering wheel and his eyes on the road, unbothered, a tiny shrug.
+4.6-5.8s: Abu Fayez answers flatly, without looking at anyone, hands still on the wheel.
+5.8-10s: silence. Umm Fayez looks ahead; Firas looks out of the side window; the street keeps sliding past.
+Nobody touches the rear-view mirror at any point; the mirror stays still and shows no face or reflection of anyone. Only the three people already in the car, no extra faces, no overlays, no inserted images.
+Audio: Low engine hum and road noise. Umm Fayez, puzzled: «لحقت تحسب إشي؟» Abu Fayez, flat and dry: «شغلها يختي.» Engine hum. No music.
 ```
 
 ---
@@ -138,7 +139,8 @@ Audio: Low engine hum and road noise. Umm Fayez, puzzled: «لحقت تحسب إ
 | 1 | 89c97685-a8c8-42b0-ba61-ef1f9508cdca | `episodes/ep02/videos/ep02_take1.mp4` |
 | 2 | d59bc1b7-a416-4385-806a-72433db91df2 | `episodes/ep02/videos/ep02_take2.mp4` |
 | 3 | 5c8d6380-3973-4bd4-8ee0-c705da21c85a | `episodes/ep02/videos/ep02_take3.mp4` |
-| 4 | 8be57ab5-cf0e-4b9b-b7e2-d9c664946d4b | `episodes/ep02/videos/ep02_take4.mp4` |
+| 4 | 4719dfea-b192-41ff-ae29-0c9ba901d111 (إعادة بدون المراية) | `episodes/ep02/videos/ep02_take4.mp4` |
+| 4 القديم | 8be57ab5-cf0e-4b9b-b7e2-d9c664946d4b (أبو فايز بلفّ المراية وبتطلع صورة فراس فيها، مرفوض) | `episodes/ep02/videos/ep02_take4_v1_mirror.mp4` |
 | كاملة | — | `episodes/ep02/videos/ep02_full.mp4` (56 ث) |
 
 الفيديوهات مش بـgit (كبار). ملاحظة: بالتيك 1 والتيك 4 توقيت الكلام بالفيديو مش مطابق لملف الصوت تبعنا، يعني الموديل ممكن يكون عمل الصوت من عنده. التيك 2 والتيك 3 مطابقين.
