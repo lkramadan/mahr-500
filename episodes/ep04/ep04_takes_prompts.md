@@ -81,3 +81,17 @@ Static camera, exactly the framing of @Image 4 start frame: the building stairwe
 5.4–7 s: Firas stops and gives her a flat, betrayed look; Abu Fayez keeps walking.
 Only Umm Fayez speaks, in a soft whisper; lips move only on her line, in sync with @Audio 1. Natural stairwell light, film grain. No music.
 ```
+
+---
+
+## النتائج (Happy Wan، 1080×1920)
+
+| التيك | Job | صوت التيك (media) | المدة | ملاحظات |
+|---|---|---|---|---|
+| T1 | 03fe214e-7762-4291-b4a6-c089f6de3952 | 5439aa72-8167-4725-a0fc-d19d30db1fc2 | 13.0 ث | نفس زاوية المحل، فراس بيفرجي أمه التلفون وهي بتبتسم |
+| T2 | b01f9a08-b596-4555-95a6-eff52913e806 | 11463071-9987-412c-bce0-275a30886dbb | 30.0 ث | الكادر والإضاءة ثابتين طول التيك، وبالآخر أبو فايز وأم فايز بيوقفوا وفراس بيقوم |
+| T3 | 3a474b7d-bbbd-42cf-ac9e-5a007306859a | d1cdc995-4bf1-49fb-bc42-69277396ebcf | 7.0 ث | نازلين عالدرج، أم فايز بتمسك إيد فراس وبتهمسله |
+
+- الحلقة كاملة: `videos/ep04_full.mp4` (50.1 ث)، ونسخة منها بـ `FINAL/ep04_final.mp4`.
+- التكلفة: 200 كريدت.
+- مزامنة الشفايف ما انفحصت بالسمع.
