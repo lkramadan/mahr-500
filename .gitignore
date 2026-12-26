@@ -64,3 +64,6 @@ episodes/ep08/images/take1_start_frame_old.png
 # ep00: unpicked narrator recordings
 audio/voices/narrator/narrator_sample_*.mp3
 audio/voices/narrator/narrator_full_[13].mp3
+
+# title cards: uncompressed intro clips
+*.mov
