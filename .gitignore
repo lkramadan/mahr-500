@@ -60,3 +60,7 @@ episodes/ep06/images/ref_prius_*.jpg
 audio/voices/customer/customer_sample_[12].mp3
 audio/voices/umm_raed/umm_raed_sample_[13].mp3
 episodes/ep08/images/take1_start_frame_old.png
+
+# ep00: unpicked narrator recordings
+audio/voices/narrator/narrator_sample_*.mp3
+audio/voices/narrator/narrator_full_[13].mp3

@@ -4,6 +4,7 @@
 
 | الحلقة | الملف | المدة | المصدر |
 |---|---|---|---|
+| 0 (البداية) | `ep00_final.mp4` | 78.8 ث | `episodes/ep00/videos/final_v1/ep00_full_v1.mp4` (10 لقطات من Happy Wan، راوي وأصواتنا من ElevenLabs، بطاقات الأسماء والمنشور والعنوان، ثيم المسلسل ومؤثرات صوتية، ✅ معتمدة) |
 | 1 | `ep01_final.mp4` | 69.9 ث | مونتاج After Effects (`ae/EP01.mp4`) |
 | 2 | `ep02_final.mp4` | 56.2 ث | `episodes/ep02/videos/final/ep02_full_final_sfx.mp4` (حوار + مؤثرات) |
 | 3 | `ep03_final.mp4` | 53.2 ث | `episodes/ep03/videos/final/ep03_full_final.mp4` (صوتنا من ElevenLabs فوق الفيديو) |

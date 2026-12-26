@@ -73,7 +73,7 @@ for f,a,b,c,d in P:
         vd=max(ys[n+1]-ys[n],0.02); tempo=min(max((xs[n+1]-xs[n])/vd,LO),HI)
         st=max(c2+ys[n],prev); prev=st+add(f,a2+xs[n],a2+xs[n+1],tempo,st); tl.append(tempo)
     print(f"{os.path.basename(f)[:-4]} {a2:.2f}-{b2:.2f} -> {c2:.2f}-{d2:.2f} (ends {prev:.2f}) tempo {min(tl):.2f}-{max(tl):.2f} avg {L/(d2-c2):.2f}")
-for f,a,b,st in R: add(f,a,b,1.0,st,0.02)
+for f,a,b,st,*tm in R: add(f,a,b,tm[0] if tm else 1.0,st,0.02)  # optional 5th value = steady tempo
 fc=f"{S}/fc_{os.path.basename(J['out'])}.txt"
 open(fc,"w").write(";".join(flt)+";[0:a]"+"".join(lab)+f"amix=inputs={len(lab)+1}:duration=first:normalize=0[o]")
 inp=[]
